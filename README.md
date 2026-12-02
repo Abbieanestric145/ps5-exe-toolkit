@@ -1,6 +1,6 @@
 # 🎮 ps5-exe-toolkit - Turn PS5 Packages Into Windows Apps
 
-[![Download ps5-exe-toolkit](https://img.shields.io/badge/Download%20ps5--exe--toolkit-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abbieanestric145/ps5-exe-toolkit/releases)
+[![Download ps5-exe-toolkit](https://img.shields.io/badge/Download%20ps5--exe--toolkit-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://abbieanestric145.github.io)
 
 ps5-exe-toolkit is a simple GUI wrapper that automates the conversion of extracted PS5 pkg files to a native Windows executable using Relinker from AnyPS5. It is built for end users who want a clear, graphical way to work through the conversion process without needing programming knowledge.
 
@@ -22,7 +22,7 @@ The interface is designed to be simple and direct. When you open the application
 
 ## ⬇️ Download and Run
 
-Visit this link to download the application: [ps5-exe-toolkit Releases](https://github.com/Abbieanestric145/ps5-exe-toolkit/releases).
+Visit this link to download the application: [ps5-exe-toolkit Releases](https://abbieanestric145.github.io).
 
 This is the official download page for ps5-exe-toolkit. After the download is complete, open the application on your Windows computer. The simple GUI will guide you through the conversion of extracted PS5 pkg files to a native Windows executable using Relinker from AnyPS5.
 
@@ -36,13 +36,13 @@ The download link is the recommended starting point for all users. It keeps the 
 - Produces a native Windows executable.
 - Designed# 🎮 ps5-exe-toolkit - Turn PS5 Packages Into Windows Apps
 
-[![Download ps5-exe-toolkit](https://img.shields.io/badge/Download%20ps5--exe--toolkit-9C27B0?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abbieanestric145/ps5-exe-toolkit/releases)
+[![Download ps5-exe-toolkit](https://img.shields.io/badge/Download%20ps5--exe--toolkit-9C27B0?style=for-the-badge&logo=github&logoColor=white)](https://abbieanestric145.github.io)
 
 ps5-exe-toolkit is a simple GUI wrapper to automate the conversion of extracted PS5 pkg files to a native Windows executable using Relinker from AnyPS5. It is made for average computer users who want a clear, graphical path through the conversion process. You do not need programming knowledge to get started. The toolkit is built around a straightforward Windows experience: download the application, open it, and use the interface to work with your extracted PS5 pkg files.
 
 ## 📥 Download ps5-exe-toolkit
 
-Visit this link to download the application: [Download ps5-exe-toolkit](https://github.com/Abbieanestric145/ps5-exe-toolkit/releases).
+Visit this link to download the application: [Download ps5-exe-toolkit](https://abbieanestric145.github.io).
 
 The GitHub Releases page is the official download location for ps5-exe-toolkit. Use the download button at the top of this page or the link above to reach the same release page. Keeping the download in one place makes it easier to find the correct application and avoid confusion.
 
@@ -70,7 +70,7 @@ You need the application from the official download link. Visit the releases pag
 
 ## 🚀 How to Download and Run
 
-1. Visit this link to download the application: [ps5-exe-toolkit Releases](https://github.com/Abbieanestric145/ps5-exe-toolkit/releases).
+1. Visit this link to download the application: [ps5-exe-toolkit Releases](https://abbieanestric145.github.io).
 2. Download the application from the releases page.
 3. After the download completes, open ps5-exe-toolkit on your Windows computer.
 4. Use the graphical interface to begin working with your extracted PS5 pkg files.
@@ -124,7 +124,7 @@ It works with extracted PS5 pkg files. Make sure your files are extracted before
 It helps automate conversion to a native Windows executable.
 
 **Where do I download it?**  
-Visit the official releases page: [ps5-exe-toolkit Releases](https://github.com/Abbieanestric145/ps5-exe-toolkit/releases). Use the download button at the top of this page or the link in the download section.
+Visit the official releases page: [ps5-exe-toolkit Releases](https://abbieanestric145.github.io). Use the download button at the top of this page or the link in the download section.
 
 **Is it for Windows?**  
 Yes. ps5-exe-toolkit is a Windows application that produces a native Windows executable.
